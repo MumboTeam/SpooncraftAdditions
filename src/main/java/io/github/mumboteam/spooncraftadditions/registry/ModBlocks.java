@@ -34,6 +34,8 @@ public class ModBlocks {
 
     public static final Block SPAWN_DIORAMA = register("spawn_diorama", DioramaBlock::new);
     public static final Block RUNNING_STATUE = register("running_statue", TagStatueBlock::new);
+    public static final Block GOLD_CASH_REGISTER = register("gold_cash_register", TagStatueBlock::new);
+    public static final Block SILVER_CASH_REGISTER = register("silver_cash_register", TagStatueBlock::new);
 
     public static Block register(String path, Function<BlockBehaviour.Properties, Block> function) {
         Identifier id = Identifier.fromNamespaceAndPath(SpooncraftAdditions.ID, path);

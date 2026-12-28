@@ -88,6 +88,8 @@ public class ModItems {
 
     public static final Item DIORAMA_S5_FINAL = register("spawn_diorama", (settings -> new PlaceableCosmetic(ModBlocks.SPAWN_DIORAMA, settings.rarity(Rarity.UNCOMMON).overrideDescription("item.spooncraftadditions.spawn_diorama").stacksTo(1), "item.spooncraftadditions.spawn_diorama.desc")));
     public static final Item TAG_WINNER_S6 = register("running_statue", (settings -> new PlaceableCosmetic(ModBlocks.RUNNING_STATUE, settings.rarity(Rarity.UNCOMMON).overrideDescription("item.spooncraftadditions.running_statue").stacksTo(1), "item.spooncraftadditions.running_statue.desc")));
+    public static final Item GOLD_CASH_REGISTER = register("gold_cash_register", (settings -> new PlaceableCosmetic(ModBlocks.GOLD_CASH_REGISTER, settings.rarity(Rarity.UNCOMMON).overrideDescription("item.spooncraftadditions.gold_cash_register").stacksTo(1), "item.spooncraftadditions.gold_cash_register.desc")));
+    public static final Item SILVER_CASH_REGISTER = register("silver_cash_register", (settings -> new PlaceableCosmetic(ModBlocks.SILVER_CASH_REGISTER, settings.rarity(Rarity.UNCOMMON).overrideDescription("item.spooncraftadditions.silver_cash_register").stacksTo(1), "item.spooncraftadditions.silver_cash_register.desc")));
 
     public static final Item MUSIC_DISC_CACTUS_STRING_SAND = register("music_disc_cactus_string_sand", (settings) -> new MusicDisc(settings, "cactus_string_sand", ModJukeboxSongs.CACTUS_STRING_SAND));
     public static final Item MUSIC_DISC_CORRIDOR = register("music_disc_corridor", (settings) -> new MusicDisc(settings, "corridor", ModJukeboxSongs.CORRIDOR));
@@ -169,6 +171,8 @@ public class ModItems {
 
                     entries.accept(DIORAMA_S5_FINAL);
                     entries.accept(TAG_WINNER_S6);
+                    entries.accept(GOLD_CASH_REGISTER);
+                    entries.accept(SILVER_CASH_REGISTER);
                 })).build()
         );
 
